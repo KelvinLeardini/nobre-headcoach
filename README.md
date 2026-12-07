@@ -10,7 +10,7 @@ Landing Page de alta conversão desenvolvida para o **Coach Nobre**, Head Coach 
 - **Seções Estruturadas:** NavBar fixa com blur e menu mobile, Hero com foto oficial, Sobre Mim & Metodologia, Serviços, Trajetória Competitiva em timeline, Resultados de Alunos com emblemas oficiais de Elo e Footer.
 - **Área de Contato em Duas Abas:**
   - **Discord Direto:** exibição e cópia rápida do usuário `bnobre7` + acesso direto ao servidor.
-  - **Formulário de Agendamento:** 11 campos validados com pré-visualização dinâmica do emblema de Elo e envio assíncrono via **FormSubmit** (sem recarregar a página).
+  - **Formulário de Agendamento:** 11 campos validados com pré-visualização dinâmica do emblema de Elo e envio assíncrono via **Web3Forms** (sem recarregar a página).
 
 ## Tecnologias Utilizadas
 
@@ -19,7 +19,7 @@ Landing Page de alta conversão desenvolvida para o **Coach Nobre**, Head Coach 
 - **JavaScript (Vanilla JS)**
 - **Three.js (r128)** via CDN
 - **BoxIcons (2.1.4)** via CDN
-- **FormSubmit** (envio de formulário via AJAX)
+- **Web3Forms** (envio de formulário via AJAX)
 
 ## Estrutura de Arquivos
 
@@ -70,7 +70,7 @@ Você pode usar qualquer uma das opções abaixo:
 
 ## Configurações
 
-- **Ativação do Formulário (FormSubmit):** no primeiro envio feito em produção (ou `localhost`), o FormSubmit enviará um e-mail de confirmação para `contatocoach.nobre@gmail.com`. Clique em **Activate Form** para liberar os envios definitivos. Para alterar o e-mail ou provedor, edite `FORM_ENDPOINT` em `script.js`.
+- **Envio do Formulário (Web3Forms):** configurado em `script.js` (`FORM_ENDPOINT` e `WEB3FORMS_ACCESS_KEY`) com destino para `contatocoach.nobre@gmail.com`.
 - **Ajuste de Cores/Performance do 3D:** edite o objeto `MORPH_CONFIG` em `script.js`.
 
 ## Subindo para o GitHub

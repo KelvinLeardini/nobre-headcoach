@@ -166,10 +166,10 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // CONFIGURAÇÃO: Endpoint de envio de e-mail via FormSubmit (destino: contatocoach.nobre@gmail.com).
-  // No primeiro envio, confirme o e-mail de ativação enviado pelo FormSubmit na caixa de entrada.
-  // Caso queira trocar de provedor (ex.: Web3Forms ou EmailJS), substitua a URL abaixo e adicione sua chave de API/access_key no payload.
-  const FORM_ENDPOINT = 'https://formsubmit.co/ajax/contatocoach.nobre@gmail.com';
+  // CONFIGURAÇÃO: Endpoint e chave de API do Web3Forms (destino: contatocoach.nobre@gmail.com).
+  // Caso queira alterar o e-mail de destino ou provedor, substitua o endpoint e a access_key abaixo.
+  const FORM_ENDPOINT = 'https://api.web3forms.com/submit';
+  const WEB3FORMS_ACCESS_KEY = 'e14e4fe2-77eb-4ddd-86bb-7224ee1a9038';
 
   const showFeedback = (type, message) => {
     formFeedback.hidden = false;
@@ -211,11 +211,6 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      if (window.location.protocol === 'file:') {
-        showFeedback('error', 'O FormSubmit bloqueia envios via arquivo local (file://). Abra o site por um servidor local (ex.: Live Server / http://localhost) ou após publicar.');
-        return;
-      }
-
       const btnText = submitBtn.querySelector('.btn__text');
       const btnIcon = submitBtn.querySelector('i');
       submitBtn.disabled = true;
@@ -223,41 +218,41 @@ document.addEventListener('DOMContentLoaded', () => {
       btnIcon.className = 'bx bx-loader-alt bx-spin';
 
       const formData = new FormData(contactForm);
-      const submitData = new FormData();
-      submitData.append('_subject', 'Novo Contato — Landing Page Coach Nobre');
-      submitData.append('_template', 'table');
-      submitData.append('_captcha', 'false');
-      submitData.append('Nome', formData.get('Nome'));
-      submitData.append('Idade', formData.get('Idade'));
-      submitData.append('RiotID + #', formData.get('RiotID'));
-      submitData.append('Posição Jogada', formData.get('Posicao_Jogada'));
-      submitData.append('Elo Atual', formData.get('Elo_Atual'));
-      submitData.append('Telefone com DDD', formData.get('Telefone_DDD'));
-      submitData.append('ID Discord', formData.get('ID_Discord'));
-      submitData.append('Serviço Desejado', formData.get('Servico'));
-      submitData.append('Preferência de Coach', formData.get('Preferencia_Coach'));
-      submitData.append('Motivo da Contratação', formData.get('Motivo_Contratacao'));
-      submitData.append('Como ficou sabendo', formData.get('Como_Ficou_Sabendo'));
+      const payload = {
+        access_key: WEB3FORMS_ACCESS_KEY,
+        subject: 'Novo Contato — Landing Page Coach Nobre',
+        from_name: 'Landing Page Coach Nobre',
+        Nome: formData.get('Nome'),
+        Idade: formData.get('Idade'),
+        'RiotID + #': formData.get('RiotID'),
+        'Posição Jogada': formData.get('Posicao_Jogada'),
+        'Elo Atual': formData.get('Elo_Atual'),
+        'Telefone com DDD': formData.get('Telefone_DDD'),
+        'ID Discord': formData.get('ID_Discord'),
+        'Serviço Desejado': formData.get('Servico'),
+        'Preferência de Coach': formData.get('Preferencia_Coach'),
+        'Motivo da Contratação': formData.get('Motivo_Contratacao'),
+        'Como ficou sabendo': formData.get('Como_Ficou_Sabendo')
+      };
 
       try {
         const response = await fetch(FORM_ENDPOINT, {
           method: 'POST',
           headers: {
+            'Content-Type': 'application/json',
             Accept: 'application/json'
           },
-          body: submitData
+          body: JSON.stringify(payload)
         });
 
         const result = await response.json();
 
-        if (response.ok && (result.success === 'true' || result.success === true)) {
+        if (response.ok && result.success) {
           showFeedback('success', 'Solicitação enviada com sucesso! Nossa equipe retornará em breve pelo seu WhatsApp ou Discord.');
           contactForm.reset();
           if (eloPreview) {
             eloPreview.hidden = true;
           }
-        } else if (result.message && /activation/i.test(result.message)) {
-          showFeedback('error', 'Formulário aguardando ativação: confirme o link enviado pelo FormSubmit para contatocoach.nobre@gmail.com e tente novamente.');
         } else {
           showFeedback('error', result.message || 'Não foi possível enviar no momento. Tente novamente ou entre em contato direto pelo Discord: bnobre7.');
         }
