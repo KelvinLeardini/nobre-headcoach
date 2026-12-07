@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Coach Nobre — Head Coach de League of Legends. Desenvolvimento individual de jogadores e gestão estratégica de equipes competitivas (Diamante a Mestre+).">
+  <title>NOBRE — Head Coach de League of Legends</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/images/logos/nobre-logotipo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container navbar__container">
+      <a href="#hero" class="navbar__brand" aria-label="NOBRE — Início">
+        <span class="navbar__logo-wrap">
+          <img src="assets/images/logos/nobre-logotipo.png" alt="Logotipo NOBRE" class="navbar__logo-img">
+        </span>
+        <span class="navbar__brand-text">NOBRE</span>
+      </a>
+
+      <nav class="navbar__nav" id="navMenu" aria-label="Navegação principal">
+        <ul class="navbar__list">
+          <li><a href="#sobre" class="navbar__link"><i class="bx bx-user" aria-hidden="true"></i><span>Sobre</span></a></li>
+          <li><a href="#servicos" class="navbar__link"><i class="bx bx-layer" aria-hidden="true"></i><span>Serviços</span></a></li>
+          <li><a href="#trajetoria" class="navbar__link"><i class="bx bx-history" aria-hidden="true"></i><span>Trajetória</span></a></li>
+          <li><a href="#resultados" class="navbar__link"><i class="bx bx-line-chart" aria-hidden="true"></i><span>Resultados</span></a></li>
+          <li><a href="#contato" class="navbar__link"><i class="bx bx-chat" aria-hidden="true"></i><span>Contato</span></a></li>
+        </ul>
+        <a href="#contato" class="btn btn--primary navbar__cta">
+          <i class="bx bx-calendar-event" aria-hidden="true"></i>
+          <span>Agendar Sessão</span>
+        </a>
+      </nav>
+
+      <button type="button" class="navbar__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMenu">
+        <i class="bx bx-menu" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <canvas id="hero-3d-bg" aria-hidden="true"></canvas>
+      <div class="hero__bg-glow" aria-hidden="true"></div>
+      <div class="container hero__container">
+        <div class="hero__content reveal">
+          <div class="hero__badge">
+            <i class="bx bxs-crown" aria-hidden="true"></i>
+            <span>Alto Rendimento • Ferro ao Mestre+</span>
+          </div>
+          <h1 class="hero__title">
+            <span class="hero__title-accent">NOBRE</span> — HEAD COACH DE LEAGUE OF LEGENDS
+          </h1>
+          <p class="hero__subtitle">
+            Desenvolvimento individual de jogadores e gestão estratégica de equipes competitivas (Diamante a Mestre+). Sessões presenciais (Rio de Janeiro) e online.
+          </p>
+          <div class="hero__actions">
+            <a href="#contato" class="btn btn--primary btn--lg">
+              <i class="bx bx-calendar-check" aria-hidden="true"></i>
+              <span>Garanta sua Sessão Individual</span>
+              <i class="bx bx-right-arrow-alt" aria-hidden="true"></i>
+            </a>
+            <a href="#resultados" class="btn btn--outline btn--lg">
+              <i class="bx bx-trophy" aria-hidden="true"></i>
+              <span>Ver Resultados</span>
+            </a>
+          </div>
+          <div class="hero__highlights">
+            <div class="hero__stat">
+              <span class="hero__stat-value"><i class="bx bx-award" aria-hidden="true"></i>5+ Anos</span>
+              <span class="hero__stat-label">Cenário Competitivo</span>
+            </div>
+            <div class="hero__stat-divider" aria-hidden="true"></div>
+            <div class="hero__stat">
+              <span class="hero__stat-value"><i class="bx bx-shield-quarter" aria-hidden="true"></i>Mestre+</span>
+              <span class="hero__stat-label">Gestão de Equipes</span>
+            </div>
+            <div class="hero__stat-divider" aria-hidden="true"></div>
+            <div class="hero__stat">
+              <span class="hero__stat-value"><i class="bx bx-map-pin" aria-hidden="true"></i>Online &amp; RJ</span>
+              <span class="hero__stat-label">Atendimento Flexível</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__media reveal">
+          <div class="hero__photo-frame">
+            <div class="hero__photo-accent" aria-hidden="true"></div>
+            <img src="assets/images/Nobre.jpeg" alt="Coach Nobre — Head Coach de League of Legends" class="hero__photo">
+            <div class="hero__photo-fade" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="sobre">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow"><i class="bx bx-compass" aria-hidden="true"></i>Perfil &amp; Metodologia</span>
+          <h2 class="section__title">Sobre Mim e Metodologia</h2>
+          <p class="section__description">
+            Head Coach de League of Legends com sólida experiência à frente de equipes competitivas (elo médio Diamante-Mestre e Mestre+), especializado em preparação de drafts, gestão de champion pool, estruturação de treinos e fundador da Gallardo E-Sports.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="card pillar-card reveal">
+            <div class="card__icon">
+              <i class="bx bx-book-open" aria-hidden="true"></i>
+            </div>
+            <h3 class="card__title">Materiais Teóricos Estruturados</h3>
+            <p class="card__text">
+              Guias visuais, conceitos de macro e fundamentos organizados para acelerar o entendimento estratégico dentro e fora de jogo.
+            </p>
+          </article>
+
+          <article class="card pillar-card reveal">
+            <div class="card__icon">
+              <i class="bx bx-conversation" aria-hidden="true"></i>
+            </div>
+            <h3 class="card__title">Didática Interativa e Escuta Ativa</h3>
+            <p class="card__text">
+              Sessões construídas a partir da leitura de jogo do aluno, estimulando pensamento crítico em vez de respostas decoradas.
+            </p>
+          </article>
+
+          <article class="card pillar-card reveal">
+            <div class="card__icon">
+              <i class="bx bx-target-lock" aria-hidden="true"></i>
+            </div>
+            <h3 class="card__title">Atividades Práticas de Treino</h3>
+            <p class="card__text">
+              Exercícios direcionados para fixação de fundamentos mecânicos, controle de wave, tempo de rotação e execução em partida.
+            </p>
+          </article>
+
+          <article class="card pillar-card reveal">
+            <div class="card__icon">
+              <i class="bx bx-trending-up" aria-hidden="true"></i>
+            </div>
+            <h3 class="card__title">Planejamento Estratégico</h3>
+            <p class="card__text">
+              Metas claras de curto, médio e longo prazo com métricas acompanháveis para evolução consistente no elo e no competitivo.
+            </p>
+          </article>
+        </div>
+
+        <div class="languages-bar reveal" aria-label="Idiomas atendidos">
+          <div class="languages-bar__label">
+            <i class="bx bx-globe" aria-hidden="true"></i>
+            <span>Idiomas Atendidos</span>
+          </div>
+          <p class="languages-bar__list">
+            Português (Nativo) <span>•</span> Inglês (Avançado - C1) <span>•</span> Francês (Básico - A2) <span>•</span> Libras (Básico)
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="servicos">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow"><i class="bx bx-bolt-circle" aria-hidden="true"></i>Especialidades</span>
+          <h2 class="section__title">O Que Eu Ofereço</h2>
+          <p class="section__description">
+            Metodologia aplicada para desbloquear seu potencial individual na Solo/Duo ou elevar o nível tático da sua equipe.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="card service-card reveal">
+            <div class="service-card__top">
+              <div class="card__icon card__icon--crimson">
+                <i class="bx bx-video-recording" aria-hidden="true"></i>
+              </div>
+              <span class="service-card__number">01</span>
+            </div>
+            <h3 class="card__title">Análise de Perfil e VOD Review</h3>
+            <p class="card__text">
+              Diagnóstico detalhado de partidas, tomada de decisão e correção de hábitos que travam sua consistência e taxa de vitória.
+            </p>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="service-card__top">
+              <div class="card__icon card__icon--diamond">
+                <i class="bx bx-map-alt" aria-hidden="true"></i>
+              </div>
+              <span class="service-card__number">02</span>
+            </div>
+            <h3 class="card__title">Micro e Macro Game</h3>
+            <p class="card__text">
+              Desenvolvimento técnico, tempo e turnos, prioridade de rota e janelas do suporte para dominar o ritmo do mapa.
+            </p>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="service-card__top">
+              <div class="card__icon card__icon--gold">
+                <i class="bx bx-sitemap" aria-hidden="true"></i>
+              </div>
+              <span class="service-card__number">03</span>
+            </div>
+            <h3 class="card__title">Drafts e Champion Pool</h3>
+            <p class="card__text">
+              Definição de champion pool por rota, composições estratégicas (wombo combo, siege, pick/skirmish, scaling) e estudo de picks/bans competitivos.
+            </p>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="service-card__top">
+              <div class="card__icon card__icon--crimson">
+                <i class="bx bx-calendar-check" aria-hidden="true"></i>
+              </div>
+              <span class="service-card__number">04</span>
+            </div>
+            <h3 class="card__title">Planos de Treino e Acompanhamento</h3>
+            <p class="card__text">
+              Rotinas personalizadas e acompanhamento contínuo para evolução consistente na Solo/Duo ou cenário competitivo.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section trajectory" id="trajetoria">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow"><i class="bx bx-medal" aria-hidden="true"></i>Experiência Competitiva</span>
+          <h2 class="section__title">Minha Trajetória</h2>
+          <p class="section__description">
+            Atuação consistente na liderança técnica e estratégica de equipes em torneios competitivos de alto nível.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline__item timeline__item--current reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <span class="timeline__period"><i class="bx bx-calendar" aria-hidden="true"></i>2026.2 – Atual</span>
+                <span class="timeline__badge timeline__badge--active"><i class="bx bxs-flame" aria-hidden="true"></i>Atual</span>
+              </div>
+              <h3 class="timeline__org">Gallardo E-Sports (GLL)</h3>
+              <p class="timeline__role"><i class="bx bx-crown" aria-hidden="true"></i>Fundador e Head Coach</p>
+              <p class="timeline__details">
+                Line principal (Elo médio Diamante a Mestre).
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <span class="timeline__period"><i class="bx bx-calendar" aria-hidden="true"></i>2026.1 – 2026.2</span>
+                <span class="timeline__badge"><i class="bx bx-trophy" aria-hidden="true"></i>Semifinalista</span>
+              </div>
+              <h3 class="timeline__org">NKZ</h3>
+              <p class="timeline__role"><i class="bx bx-shield-alt-2" aria-hidden="true"></i>Head Coach</p>
+              <p class="timeline__details">
+                Line Academy / Academy Alpha (Diamante IV a Mestre) • Semifinalista da Copa do Kraken.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <span class="timeline__period"><i class="bx bx-calendar" aria-hidden="true"></i>2022 – 2023</span>
+                <span class="timeline__badge"><i class="bx bx-trophy" aria-hidden="true"></i>Mestre+</span>
+              </div>
+              <h3 class="timeline__org">LCN</h3>
+              <p class="timeline__role"><i class="bx bx-shield-alt-2" aria-hidden="true"></i>Head Coach</p>
+              <p class="timeline__details">
+                Line principal (Mestre+) • Semifinalista da Liga Pink e Quartas de final da Empoliga.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <span class="timeline__period"><i class="bx bx-calendar" aria-hidden="true"></i>2021 – 2022</span>
+                <span class="timeline__badge"><i class="bx bx-trophy" aria-hidden="true"></i>Mestre+</span>
+              </div>
+              <h3 class="timeline__org">Aguiar E-Sports</h3>
+              <p class="timeline__role"><i class="bx bx-shield-alt-2" aria-hidden="true"></i>Head Coach</p>
+              <p class="timeline__details">
+                Line principal (Mestre+) • Semifinalista da Empoliga.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section results" id="resultados">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow"><i class="bx bx-bar-chart-alt-2" aria-hidden="true"></i>Evolução Comprovada</span>
+          <h2 class="section__title">Resultados de Alunos</h2>
+          <p class="section__description">
+            Progresso mensurável construído com método, disciplina tática e acompanhamento contínuo.
+          </p>
+        </div>
+
+        <div class="results-spotlight reveal">
+          <div class="results-spotlight__badge">
+            <i class="bx bxs-trophy" aria-hidden="true"></i>
+            <span>Destaque de Evolução</span>
+          </div>
+          <div class="results-spotlight__progression">
+            <span class="elo-pill elo-pill--origin">
+              <span class="elo-emblem elo-emblem--sm">
+                <img src="assets/images/elos/emblem-platinum.png" alt="Emblema Platina" class="elo-emblem__img">
+              </span>
+              <span>Platina 1</span>
+            </span>
+            <span class="results-spotlight__arrow" aria-hidden="true">
+              <i class="bx bx-chevrons-right"></i>
+            </span>
+            <span class="elo-pill elo-pill--target">
+              <span class="elo-emblem elo-emblem--sm">
+                <img src="assets/images/elos/emblem-diamond.png" alt="Emblema Diamante" class="elo-emblem__img">
+              </span>
+              <span>Diamante 2</span>
+            </span>
+          </div>
+          <p class="results-spotlight__caption">
+            Evolução de <strong>Platina 1 → Diamante 2</strong> em <strong>2 meses de acompanhamento</strong>
+          </p>
+        </div>
+
+        <div class="results-grid">
+          <article class="card result-card result-card--master reveal">
+            <div class="result-card__icon result-card__icon--emblem">
+              <img src="assets/images/elos/emblem-master.png" alt="Emblema Mestre" class="elo-emblem__img">
+            </div>
+            <div class="result-card__body">
+              <span class="result-card__tag"><i class="bx bx-trending-up" aria-hidden="true"></i>Solo/Duo Ranqueada</span>
+              <h3 class="result-card__player">xzung</h3>
+              <p class="result-card__promo">Promoção para Mestre</p>
+            </div>
+          </article>
+
+          <article class="card result-card result-card--diamond reveal">
+            <div class="result-card__icon result-card__icon--emblem">
+              <img src="assets/images/elos/emblem-diamond.png" alt="Emblema Diamante" class="elo-emblem__img">
+            </div>
+            <div class="result-card__body">
+              <span class="result-card__tag"><i class="bx bx-trending-up" aria-hidden="true"></i>Solo/Duo Ranqueada</span>
+              <h3 class="result-card__player">GLL Centenas</h3>
+              <p class="result-card__promo">Promoção para Diamante I</p>
+            </div>
+          </article>
+
+          <article class="card result-card reveal">
+            <div class="result-card__icon result-card__icon--emblem">
+              <img src="assets/images/elos/emblem-platinum.png" alt="Emblema Platina" class="elo-emblem__img">
+            </div>
+            <div class="result-card__body">
+              <span class="result-card__tag"><i class="bx bx-trending-up" aria-hidden="true"></i>Solo/Duo Ranqueada</span>
+              <h3 class="result-card__player">S2 Garetinhas S2</h3>
+              <p class="result-card__promo">Promoção para Platina IV</p>
+            </div>
+          </article>
+
+          <article class="card result-card reveal">
+            <div class="result-card__icon result-card__icon--emblem">
+              <img src="assets/images/elos/emblem-platinum.png" alt="Emblema Platina" class="elo-emblem__img">
+            </div>
+            <div class="result-card__body">
+              <span class="result-card__tag"><i class="bx bx-trending-up" aria-hidden="true"></i>Solo/Duo Ranqueada</span>
+              <h3 class="result-card__player">Fury Carry</h3>
+              <p class="result-card__promo">Promoção para Platina IV</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contato">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow"><i class="bx bx-message-square-detail" aria-hidden="true"></i>Agendamento &amp; Contato</span>
+          <h2 class="section__title">Comece Sua Evolução</h2>
+          <p class="section__description">
+            Escolha a melhor forma para falar comigo: contato direto no Discord ou envio do formulário de agendamento.
+          </p>
+        </div>
+
+        <div class="contact-tabs reveal">
+          <div class="tabs__nav" role="tablist" aria-label="Opções de contato">
+            <button type="button" class="tabs__btn is-active" id="tab-discord" role="tab" aria-selected="true" aria-controls="panel-discord" data-tab="discord">
+              <i class="bx bxl-discord-alt" aria-hidden="true"></i>
+              <span>Contato Direto via Discord</span>
+            </button>
+            <button type="button" class="tabs__btn" id="tab-form" role="tab" aria-selected="false" aria-controls="panel-form" data-tab="form">
+              <i class="bx bx-envelope" aria-hidden="true"></i>
+              <span>Formulário de Agendamento</span>
+            </button>
+          </div>
+
+          <div class="tabs__panels">
+            <div class="tabs__panel is-active" id="panel-discord" role="tabpanel" aria-labelledby="tab-discord">
+              <div class="discord-panel">
+                <div class="discord-panel__icon">
+                  <i class="bx bxl-discord-alt" aria-hidden="true"></i>
+                </div>
+                <h3 class="discord-panel__title">Fale diretamente pelo Discord</h3>
+                <p class="discord-panel__text">
+                  Prefere uma resposta rápida para tirar dúvidas sobre a metodologia, disponibilidade de horários ou coaching para sua equipe? Chame diretamente no Discord.
+                </p>
+
+                <div class="discord-panel__handle">
+                  <span class="discord-panel__handle-label">Usuário Discord</span>
+                  <div class="discord-panel__handle-row">
+                    <strong id="discordUsername">bnobre7</strong>
+                    <button type="button" class="btn-copy" id="copyDiscordBtn" aria-label="Copiar usuário do Discord">
+                      <i class="bx bx-copy" aria-hidden="true"></i>
+                      <span>Copiar</span>
+                    </button>
+                  </div>
+                </div>
+
+                <a href="https://discord.gg/aeZMgRphWt" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg discord-panel__cta">
+                  <i class="bx bxl-discord-alt" aria-hidden="true"></i>
+                  <span>Abrir no Discord</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="tabs__panel" id="panel-form" role="tabpanel" aria-labelledby="tab-form" hidden>
+              <form class="contact-form" id="contactForm" novalidate>
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="nome" class="form-label"><i class="bx bx-user" aria-hidden="true"></i>Nome *</label>
+                    <input type="text" id="nome" name="Nome" class="form-control" placeholder="Ou como prefere ser chamado" required>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="idade" class="form-label"><i class="bx bx-cake" aria-hidden="true"></i>Idade *</label>
+                    <input type="number" id="idade" name="Idade" class="form-control" min="10" max="99" placeholder="Não vale mentir" required>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="riotId" class="form-label"><i class="bx bx-game" aria-hidden="true"></i>RiotID + # *</label>
+                    <input type="text" id="riotId" name="RiotID" class="form-control" placeholder="Ex.: SeuNick#BR1" required>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="posicao" class="form-label"><i class="bx bx-crosshair" aria-hidden="true"></i>Posição Jogada *</label>
+                    <select id="posicao" name="Posicao_Jogada" class="form-control" required>
+                      <option value="" disabled selected>Selecione sua posição</option>
+                      <option value="Top">Top</option>
+                      <option value="Jungle">Jungle</option>
+                      <option value="Mid">Mid</option>
+                      <option value="Adc">Adc</option>
+                      <option value="Sup">Sup</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="elo" class="form-label"><i class="bx bx-shield-quarter" aria-hidden="true"></i>Elo Atual *</label>
+                    <div class="elo-select-wrap">
+                      <select id="elo" name="Elo_Atual" class="form-control" required>
+                        <option value="" disabled selected>Selecione seu elo</option>
+                        <option value="Ferro">Ferro</option>
+                        <option value="Bronze">Bronze</option>
+                        <option value="Prata">Prata</option>
+                        <option value="Ouro">Ouro</option>
+                        <option value="Platina">Platina</option>
+                        <option value="Esmeralda">Esmeralda</option>
+                        <option value="Diamante">Diamante</option>
+                        <option value="Mestre+">Mestre+</option>
+                      </select>
+                      <span class="elo-select-preview" id="eloPreview" hidden>
+                        <img src="" alt="" class="elo-emblem__img" id="eloPreviewImg">
+                      </span>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="telefone" class="form-label"><i class="bx bxl-whatsapp" aria-hidden="true"></i>Telefone com DDD *</label>
+                    <input type="tel" id="telefone" name="Telefone_DDD" class="form-control" placeholder="(21) 99999-9999" required>
+                    <small class="form-hint">Entraremos em contato com você por aqui! Deixe um número de telefone com WhatsApp :D</small>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="discord" class="form-label"><i class="bx bxl-discord-alt" aria-hidden="true"></i>ID Discord *</label>
+                    <input type="text" id="discord" name="ID_Discord" class="form-control" placeholder="Ex.: seunick" required>
+                    <small class="form-hint">Caso nossa equipe não consiga entrar em contato com você via WhatsApp, faremos contato pelo Discord :)</small>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="servico" class="form-label"><i class="bx bx-target-lock" aria-hidden="true"></i>De qual serviço você precisa? *</label>
+                    <select id="servico" name="Servico" class="form-control" required>
+                      <option value="" disabled selected>Selecione o serviço</option>
+                      <option value="Análise de Perfil + Lane Review — R$ 28,30 (35~40min)">Análise de Perfil + Lane Review — R$ 28,30 (35~40min)</option>
+                      <option value="Lane Review — R$ 19,50 (20min)">Lane Review — R$ 19,50 (20min)</option>
+                      <option value="Análise de Perfil + VOD Review — R$ 35,00 (50min~1h)">Análise de Perfil + VOD Review — R$ 35,00 (50min~1h)</option>
+                      <option value="Coach semanal (1h/dia • 5 Dias) — R$ 137,00">Coach semanal (1h/dia • 5 Dias) — R$ 137,00</option>
+                      <option value="Live Coach — R$ 105,00 (2 Jogos)">Live Coach — R$ 105,00 (2 Jogos)</option>
+                      <option value="Teórico para organizações — R$ 95,00/h">Teórico para organizações — R$ 95,00/h</option>
+                      <option value="Outros — GM+/Challenger">Outros — GM+/Challenger</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group form-group--full">
+                    <label for="preferencia" class="form-label"><i class="bx bx-crown" aria-hidden="true"></i>Preferência *</label>
+                    <small class="form-hint">Você tem preferência por algum coach?</small>
+                    <select id="preferencia" name="Preferencia_Coach" class="form-control" required>
+                      <option value="" disabled selected>Selecione uma opção</option>
+                      <option value="Tanto faz">Tanto faz</option>
+                      <option value="Sennaz">Sennaz</option>
+                      <option value="Nobre">Nobre</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group form-group--full">
+                    <label for="motivo" class="form-label"><i class="bx bx-message-detail" aria-hidden="true"></i>Motivo da Contratação *</label>
+                    <small class="form-hint">Nos diga o motivo do pedido. Tente explicar se suas questões são mais posicionais, mentais, táticas ou técnicas. Toda informação ajuda.</small>
+                    <textarea id="motivo" name="Motivo_Contratacao" class="form-control form-control--textarea" rows="4" placeholder="Conte um pouco sobre seus objetivos e o que deseja evoluir..." required></textarea>
+                  </div>
+
+                  <div class="form-group form-group--full">
+                    <label for="origem" class="form-label"><i class="bx bx-broadcast" aria-hidden="true"></i>Como ficou sabendo da gente *</label>
+                    <input type="text" id="origem" name="Como_Ficou_Sabendo" class="form-control" placeholder="Ex.: Instagram, Discord, Indicação de amigo, TikTok..." required>
+                  </div>
+                </div>
+
+                <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden></div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn--primary btn--lg" id="submitBtn">
+                    <span class="btn__text">Enviar Solicitação</span>
+                    <i class="bx bx-send" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__container">
+      <div class="footer__brand">
+        <div class="footer__brand-row">
+          <span class="footer__logo-wrap">
+            <img src="assets/images/logos/nobre-logotipo.png" alt="Logotipo NOBRE" class="footer__logo-img">
+          </span>
+          <div class="footer__brand-text">
+            <span class="footer__logo">NOBRE</span>
+            <span class="footer__tagline">Head Coach de League of Legends</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__links">
+        <a href="mailto:contatocoach.nobre@gmail.com" class="footer__link">
+          <i class="bx bx-envelope" aria-hidden="true"></i>
+          <span>contatocoach.nobre@gmail.com</span>
+        </a>
+        <span class="footer__divider" aria-hidden="true">•</span>
+        <a href="https://discord.gg/aeZMgRphWt" target="_blank" rel="noopener noreferrer" class="footer__link">
+          <i class="bx bxl-discord-alt" aria-hidden="true"></i>
+          <span>bnobre7</span>
+        </a>
+      </div>
+
+      <p class="footer__copy">
+        &copy; 2026 NOBRE. Todos os direitos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
