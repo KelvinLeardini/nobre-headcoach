@@ -830,7 +830,32 @@ textarea {
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  margin-bottom: 22px;
+  margin-bottom: 16px;
+}
+
+.results-spotlight__player-box {
+  display: flex;
+  width: fit-content;
+  margin: 0 auto 18px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 24px;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(197, 160, 89, 0.28);
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--text-primary);
+}
+
+.results-spotlight__player-box i {
+  color: var(--ouro-nobre);
+  font-size: 1.15rem;
 }
 
 .results-spotlight__progression {
@@ -901,10 +926,6 @@ textarea {
 
 .results-spotlight__caption strong {
   color: var(--text-primary);
-}
-
-.results-spotlight__caption .results-spotlight__nick {
-  color: var(--ouro-nobre);
 }
 
 .results-grid {
